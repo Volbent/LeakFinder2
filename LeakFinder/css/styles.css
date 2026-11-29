@@ -1,0 +1,52 @@
+/* css/styles.css — small custom styles on top of Bootstrap */
+
+body {
+  background: #f5f7fb;
+}
+
+.logo {
+  background: #ef4444;
+  color: #fff;
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+
+/* ---------- Login page ---------- */
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1e293b;
+  padding: 1rem;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 400px;
+}
+
+/* ---------- OTT banners: a row that scrolls sideways ---------- */
+.banner-row {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  padding-bottom: 0.5rem;
+}
+
+.banner {
+  flex: 0 0 200px;
+  color: #fff;
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.banner-name {
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+/* ---------- Analytics ---------- */
+.chart-box {
+  height: 300px;
+}
